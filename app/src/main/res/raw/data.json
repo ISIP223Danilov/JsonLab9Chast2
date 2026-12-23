@@ -1,0 +1,29 @@
+{
+  "employees": [
+    {
+      "id": 1,
+      "fullName": "Смирнов Алексей",
+      "salary": 85000,
+      "remote": false,
+      "department": { "title": "Разработка", "floor": 3 },
+      "skills": ["Kotlin", "SQL"]
+    },
+    {
+      "id": 2,
+      "fullName": "Орлова Мария",
+      "salary": 120000,
+      "remote": true,
+      "department": { "title": "Аналитика", "floor": 2 },
+      "skills": ["Python", "SQL", "Excel"]
+    },
+    {
+      "id": 3,
+      "fullName": "Ким Дмитрий",
+      "salary": 67000,
+      "remote": true,
+      "department": { "title": "Поддержка", "floor": 1 },
+      "skills": ["Linux"]
+    }
+  ],
+  "total": 3
+}
